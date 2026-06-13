@@ -1,0 +1,30 @@
+{
+  "tab": "General",
+  "columnCount": 2,
+  "sections": [
+    {
+      "dataId": "summary_section",
+      "label": "Summary",
+      "column": 1,
+      "orderInColumn": 0,
+      "relativeX": 0.0,
+      "relativeY": 0.0
+    },
+    {
+      "dataId": "casedetails_section",
+      "label": "Case Details",
+      "column": 1,
+      "orderInColumn": 1,
+      "relativeX": 0.0,
+      "relativeY": 0.34
+    },
+    {
+      "dataId": "timeline_section",
+      "label": "Timeline",
+      "column": 2,
+      "orderInColumn": 0,
+      "relativeX": 0.5,
+      "relativeY": 0.0
+    }
+  ]
+}

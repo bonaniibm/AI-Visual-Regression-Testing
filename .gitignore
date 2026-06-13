@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+
+# Playwright
+test-results/
+playwright-report/
+.playwright/
+
+# Auth / secrets — never commit captured sessions
+**/auth/state.json
+**/appsettings.json
+!**/appsettings.sample.json
+
+# IDE
+.vs/
+.idea/
+*.suo

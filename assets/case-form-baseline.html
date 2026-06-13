@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Case &middot; Customer cannot log in</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #f3f2f1; color: #242424; }
+    .command-bar { background: #fff; border-bottom: 1px solid #edebe9; padding: 12px 16px; font-weight: 600; }
+    .tabs { display: flex; gap: 20px; background: #fff; padding: 8px 16px; border-bottom: 1px solid #edebe9; }
+    .tab { padding: 6px 2px; color: #605e5c; font-size: 14px; }
+    .tab.active { color: #0f6cbd; border-bottom: 2px solid #0f6cbd; font-weight: 600; }
+    [data-id="form-container"] { padding: 16px; }
+    .form-body { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+    .col { display: flex; flex-direction: column; gap: 16px; }
+    section { background: #fff; border: 1px solid #edebe9; border-radius: 4px; padding: 14px; }
+    .section-title { font-weight: 600; margin-bottom: 10px; color: #323130; }
+    label { display: block; font-size: 12px; color: #605e5c; margin: 8px 0 2px; }
+    input { width: 100%; padding: 6px 8px; border: 1px solid #c8c6c4; border-radius: 2px; }
+    .timeline-item { font-size: 13px; color: #605e5c; padding: 6px 0; border-bottom: 1px solid #f3f2f1; }
+  </style>
+</head>
+<body>
+  <div class="command-bar">Case &middot; Customer cannot log in</div>
+
+  <div class="tabs">
+    <div class="tab active">General</div>
+    <div class="tab">Details</div>
+    <div class="tab">Related</div>
+  </div>
+
+  <div data-id="form-container">
+    <div class="form-body">
+
+      <!-- LEFT COLUMN -->
+      <div class="col">
+        <section data-id="summary_section" aria-label="Summary">
+          <div class="section-title">Summary</div>
+          <label>Customer</label>
+          <input data-id="customerid.fieldControl" value="Contoso Ltd" />
+          <label>Priority</label>
+          <input data-id="prioritycode.fieldControl" value="High" />
+        </section>
+
+        <section data-id="casedetails_section" aria-label="Case Details">
+          <div class="section-title">Case Details</div>
+          <label>Case Title</label>
+          <input data-id="title.fieldControl" value="" />
+          <label>Case Number</label>
+          <input data-id="ticketnumber.fieldControl" value="CAS-01024-T3R5" />
+          <label>Origin</label>
+          <input data-id="caseorigincode.fieldControl" value="Web" />
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div class="col">
+        <section data-id="timeline_section" aria-label="Timeline">
+          <div class="section-title">Timeline</div>
+          <div class="timeline-item">Email &middot; Case created</div>
+          <div class="timeline-item">Note &middot; Customer called back</div>
+          <div class="timeline-item">Task &middot; Follow up scheduled</div>
+        </section>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
